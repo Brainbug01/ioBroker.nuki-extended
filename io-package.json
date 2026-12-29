@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "nuki-extended",
-    "version": "3.0.0",
+    "version": "3.0.1-bb.1",
     "titleLang": {
       "en": "Nuki Smartlock & Opener",
       "de": "Nuki Smartlock & Opener",
@@ -144,7 +144,7 @@
     "type": "hardware",
     "compact": true,
     "enabled": true,
-    "nogit": true,
+    "nogit": false,
     "dependencies": [
       {
         "web": ">=1.7.1"

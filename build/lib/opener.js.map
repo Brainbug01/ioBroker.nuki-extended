@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../src/lib/opener.ts"],
+  "sourcesContent": ["/** States and actions of the Opener by their ID in the Nuki APIs */\nexport const OPENER: Record<string, Record<number, string>> = {\n    STATES: {\n        0: 'UNTRAINED',\n        1: 'ONLINE',\n        3: 'RING_TO_OPEN',\n        5: 'OPEN',\n        7: 'OPENING',\n        253: 'BOOT_RUN',\n        255: 'UNDEFINED',\n    },\n\n    ACTIONS: {\n        0: 'NO_ACTION',\n        1: 'ACTIVE RTO',\n        2: 'DEACTIVATE RTO',\n        3: 'ELECTRIC STRIKE ACTUATION',\n        4: 'ACTIVATE CM',\n        5: 'DEACTIVATE CM',\n    },\n\n    BUTTON: {\n        0: 'NO_ACTION',\n        1: 'TOGGLE RTO',\n        2: 'ACTIVATE RTO',\n        3: 'DEACTIVATE RTO',\n        4: 'TOGGLE CM',\n        5: 'ACTIVATE CM',\n        6: 'DEACTIVATE CM',\n        7: 'OPEN',\n    },\n};\n"],
+  "mappings": ";;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAAA;AAAA;AACO,MAAM,SAAiD;AAAA,EAC1D,QAAQ;AAAA,IACJ,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,KAAK;AAAA,IACL,KAAK;AAAA,EACT;AAAA,EAEA,SAAS;AAAA,IACL,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,EACP;AAAA,EAEA,QAAQ;AAAA,IACJ,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,IACH,GAAG;AAAA,EACP;AACJ;",
+  "names": []
+}
